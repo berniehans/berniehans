@@ -8,26 +8,20 @@
 
 Diseño soluciones empresariales de inteligencia artificial y automatización, con foco en sistemas agénticos, RAG, evaluación de LLMs, Microsoft Power Platform e integración en la nube.
 
+## Proyectos destacados
+
+| Proyecto | Qué puedes ver | Enlace |
+|---|---|---|
+| [**textector**](https://github.com/berniehans/textector) | Análisis explicable de textos en español. | [Descargar versión](https://github.com/berniehans/textector/releases/latest) |
+| [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Evaluación local de respuestas, formato y rendimiento de LLM. | [Ver gráficos](https://github.com/berniehans/OmniModel_Auditor/tree/master/plots) |
+| [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Recuperación híbrida local con 31 preguntas de referencia. | [Ver arquitectura](https://github.com/berniehans/AxiomRAG#readme) |
+| [**OmniSearch Mesh**](https://github.com/berniehans/OmniSearch_Mesh) | Carrera reproducible de seis algoritmos de búsqueda. | [Ver demostración](https://github.com/berniehans/OmniSearch_Mesh#readme) |
+| [**Rust Fundamentals**](https://github.com/berniehans/rust-fundamentals) | Libro y ejercicios de Rust en español. | [Leer el libro](https://berniehans.github.io/rust-fundamentals/) |
+| [**KeepAlive2**](https://github.com/berniehans/KeepAlive2) | Utilidad portátil para Windows con una demostración animada. | [Ver demostración](https://github.com/berniehans/KeepAlive2#preview) |
+
+**Más proyectos** · [Titan](https://github.com/berniehans/titan/blob/master/docs/PROJECT_PAUSE.md) (piloto Rust/CUDA en pausa) · [LazyArcade](https://github.com/berniehans/lazyarcade) · [Scraper NASA Space Apps](https://github.com/berniehans/NSAC_SCRAPER)
+
 **Cargo actual:** Rumbo · AI & Automation Solutions Architect · octubre de 2026 – actualidad.
-
-<p align="center">
-  <img src="assets/specialty-workflow.svg" width="145" alt="Power Platform: Automate / Apps" />
-  <img src="assets/specialty-agent.svg" width="145" alt="AI Agents: Copilot / Bedrock" />
-  <img src="assets/specialty-cloud.svg" width="145" alt="AWS & APIs: Cloud / Python" />
-  <img src="assets/specialty-robot.svg" width="145" alt="RPA: Enterprise automation" />
-  <img src="assets/specialty-search.svg" width="145" alt="RAG & Evals: Retrieval / Quality" />
-</p>
-
-## 🚀 Proyectos destacados
-
-| Proyecto | Qué demuestra |
-|---|---|
-| [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Recuperación híbrida local y generación externa configurable; 31 preguntas de referencia y un flujo de evaluación. |
-| [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Evaluación local de LLMs que separa el acierto del cumplimiento del formato JSON. Piloto exploratorio, no ranking de modelos. |
-| [**textector**](https://github.com/berniehans/textector) | CLI local explicable para textos en español; [versión v0.3.1](https://github.com/berniehans/textector/releases/tag/v0.3.1) y [CI multiplataforma](https://github.com/berniehans/textector/actions/runs/40247084469). Prefiltro experimental, no prueba de autoría. |
-| [**Titan**](https://github.com/berniehans/titan) | Piloto de inferencia en Rust/CUDA con [límites de ejecución y publicación documentados](https://github.com/berniehans/titan/blob/master/docs/PROJECT_PAUSE.md). No es una versión de producción. |
-
-**Más proyectos:** [OmniSearch Mesh](https://github.com/berniehans/OmniSearch_Mesh) (visualizador determinista de búsqueda) · [Rust Fundamentals](https://github.com/berniehans/rust-fundamentals) (workspace de estudio y libro en línea) · [LazyArcade](https://github.com/berniehans/lazyarcade) · [Scraper NASA Space Apps](https://github.com/berniehans/NSAC_SCRAPER)
 
 ## Contribuciones open source
 
