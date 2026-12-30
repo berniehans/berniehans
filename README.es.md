@@ -4,17 +4,11 @@
 
 <p align="center"><a href="https://berniehans.pages.dev/">Web personal</a> · <a href="https://www.linkedin.com/in/bhbenitez/">LinkedIn</a> · <a href="mailto:berniebeniteza@gmail.com">Email</a> · <a href="CAREER.es.md">Trayectoria completa</a> · <a href="https://www.credly.com/badges/6b337c94-aaa3-4324-8088-55798c31cacf?source=linked_in_profile">Certificación</a></p>
 
-## 🌐 Mi nueva web
+## AI & Automation Solutions Architect
 
-[**Visita berniehans.pages.dev →**](https://berniehans.pages.dev/)
+Diseño soluciones empresariales de inteligencia artificial y automatización, con foco en sistemas agénticos, RAG, evaluación de LLMs, Microsoft Power Platform e integración en la nube.
 
-Un espacio para reunir lo que construyo, lo que escribo y lo que voy aprendiendo sobre IA, automatización, tecnología y sociedad. Construida con **Astro y TypeScript**.
-
-[Escritos](https://berniehans.pages.dev/escritos/) · [Laboratorio de proyectos](https://berniehans.pages.dev/laboratorio/) · [Sobre mí](https://berniehans.pages.dev/sobre-mi/)
-
-Diseño e implemento automatización empresarial, desde el levantamiento y la arquitectura hasta el despliegue y soporte. Mi trabajo combina Microsoft Power Platform, Copilot Studio, RPA, APIs en Python e IA generativa en AWS.
-
-**Actualmente en EVOL** · AI & Intelligent Automation Architect · 2026-08 – Actualidad.
+**Cargo actual:** Rumbo · AI & Automation Solutions Architect · octubre de 2026 – actualidad.
 
 <p align="center">
   <img src="assets/specialty-workflow.svg" width="145" alt="Power Platform: Automate / Apps" />
@@ -24,56 +18,47 @@ Diseño e implemento automatización empresarial, desde el levantamiento y la ar
   <img src="assets/specialty-search.svg" width="145" alt="RAG & Evals: Retrieval / Quality" />
 </p>
 
-## 🚀 Proyectos de IA y automatización
+## 🚀 Proyectos destacados
 
-<p align="center">
-  <a href="https://github.com/berniehans/AxiomRAG"><img src="assets/project-axiomrag-es.svg" width="400" alt="AxiomRAG: Documentos técnicos y respuestas con citas. Búsqueda híbrida y reranking en GPU." /></a>
-  <a href="https://github.com/berniehans/OmniModel_Auditor"><img src="assets/project-omnimodel_auditor-es.svg" width="400" alt="OmniModel Auditor: Compara LLM locales en GPU de consumo. Precisión, JSON y eficiencia de hardware." /></a>
-</p>
+| Proyecto | Qué demuestra |
+|---|---|
+| [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Recuperación híbrida local y generación externa configurable; 31 preguntas de referencia y un flujo de evaluación. |
+| [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Evaluación local de LLMs que separa el acierto del cumplimiento del formato JSON. Piloto exploratorio, no ranking de modelos. |
+| [**textector**](https://github.com/berniehans/textector) | CLI local explicable para textos en español; [versión v0.3.1](https://github.com/berniehans/textector/releases/tag/v0.3.1) y [CI multiplataforma](https://github.com/berniehans/textector/actions/runs/40247084469). Prefiltro experimental, no prueba de autoría. |
+| [**Titan**](https://github.com/berniehans/titan) | Piloto de inferencia en Rust/CUDA con [límites de ejecución y publicación documentados](https://github.com/berniehans/titan/blob/master/docs/PROJECT_PAUSE.md). No es una versión de producción. |
 
-<p align="center">
-  <a href="https://github.com/berniehans/OmniSearch_Mesh"><img src="assets/project-omnisearch_mesh-es.svg" width="400" alt="OmniSearch Mesh: Seis algoritmos. Un grafo. Carrera en vivo. Semillas reproducibles y rutas interactivas." /></a>
-  <a href="https://github.com/berniehans/rust-fundamentals"><img src="assets/project-rust-fundamentals-es.svg" width="400" alt="Rust Fundamentals: 20 capítulos en un workspace de Cargo. Ownership, concurrencia y doc-tests." /></a>
-</p>
+**Más proyectos:** [OmniSearch Mesh](https://github.com/berniehans/OmniSearch_Mesh) (visualizador determinista de búsqueda) · [Rust Fundamentals](https://github.com/berniehans/rust-fundamentals) (workspace de estudio y libro en línea) · [LazyArcade](https://github.com/berniehans/lazyarcade) · [Scraper NASA Space Apps](https://github.com/berniehans/NSAC_SCRAPER)
 
-<p align="center"><a href="https://github.com/berniehans/textector"><img src="assets/project-textector-es.svg" width="400" alt="textector: Señales de estilo explicables para textos en español. Prefiltro local experimental para revisión humana." /></a></p>
+## Contribuciones open source
 
-**Más proyectos:** [LazyArcade](https://github.com/berniehans/lazyarcade) · [NASA Space Apps tools](https://github.com/berniehans/NSAC_SCRAPER)
+- [**nvdriver-windows #17**](https://github.com/nvdriver/nvdriver-windows/pull/17) · Integré una suite de validación existente para Windows en GitHub Actions. Evidencia de CI sin hardware; la ejecución en una GPU física queda fuera del alcance de las pruebas.
 
-<details>
-<summary>🎬 Demos, gráficos y arquitectura de los proyectos</summary>
+## 🎓 Formación y logros en equipo
 
-### AxiomRAG
-
-<a href="https://github.com/berniehans/AxiomRAG"><img src="assets/axiomrag-overview.svg" width="700" alt="AxiomRAG - architecture overview" /></a>
-
-### OmniModel Auditor
-
-<a href="https://github.com/berniehans/OmniModel_Auditor"><img src="https://raw.githubusercontent.com/berniehans/OmniModel_Auditor/master/plots/efficiency_scatter.png" width="700" alt="OmniModel Auditor - project preview" /></a>
-
-### OmniSearch Mesh
-
-<a href="https://github.com/berniehans/OmniSearch_Mesh"><img src="https://raw.githubusercontent.com/berniehans/OmniSearch_Mesh/main/assets/simulation.webp" width="700" alt="OmniSearch Mesh - project preview" /></a>
-
-</details>
+- [NASA Space Apps Challenge 2025](https://www.gob.pe/institucion/minedu/noticias/1307796-becarios-del-pronabec-son-finalistas-globales-en-concurso-de-innovacion-de-la-nasa-2025) · Equipo finalista global, **Memora Lab**. Desarrollé la API REST en Python que conectaba la aplicación web con un agente de Amazon Bedrock respaldado por una base de conocimiento.
+- [Hack Day Desafío América 2018](https://www.indragroup.com/es/noticias/peru-ganador-hack-day-desafio-america-iniciativa-indra-potenciar-talento-joven-latinoamerica) · Integrante del equipo ganador de Indra Perú, **Energy Core**, propuesta de gestión energética con sensores y aprendizaje automático.
+- **Maestría en Inteligencia Artificial · Universidad Nacional de Ingeniería (UNI) · 2024–2025:** Cursos completados; tesis pendiente. Promedio de cursos: 17/20.
+- **Ingeniería en Informática y Sistemas · Universidad San Ignacio de Loyola (USIL) · 2017:** Egresado; grado obtenido en 2017.
+- [**Blue Prism Certified Developer ↗**](https://www.credly.com/badges/6b337c94-aaa3-4324-8088-55798c31cacf?source=linked_in_profile)
 
 ## 🧭 Trayectoria profesional
 
 | Empresa y cargo | Periodo |
 |---|---|
-| **EVOL** · AI & Intelligent Automation Architect | 2026-08 – Actualidad |
+| **Rumbo** · AI & Automation Solutions Architect | 2026-10 – Actualidad |
+| **EVOL** · AI & Intelligent Automation Architect | 2026 |
 | **Seventec** · AI & RPA Solutions Architect | 2023-11 – 2025-05 |
 
 Anteriormente: Gesnext · Belltech · NTT Data · Indra · Equifax.  
 [**Trayectoria completa →**](CAREER.es.md)
 
-## 🎓 Formación y logros
+## 🌐 Web personal
 
-- Ganador nacional del NASA Space Apps Challenge 2025. Desarrollo de una API REST en Python como backend de un agente Amazon Bedrock con base de conocimiento para una aplicación web.
-- Ganador del Hackathon Internacional de Indra.
-- **Maestría en Inteligencia Artificial · Universidad Nacional de Ingeniería (UNI) · 2024-2025:** Cursos completados; tesis pendiente. Promedio de cursos: 17/20.
-- **Ingeniería en Informática y Sistemas · Universidad San Ignacio de Loyola (USIL) · 2017:** Egresado; grado obtenido en 2017.
-- [**Blue Prism Certified Developer ↗**](https://www.credly.com/badges/6b337c94-aaa3-4324-8088-55798c31cacf?source=linked_in_profile)
+[**Visita berniehans.pages.dev →**](https://berniehans.pages.dev/)
+
+Un espacio para reunir lo que construyo, lo que escribo y lo que voy aprendiendo sobre IA, automatización, tecnología y sociedad. Construida con **Astro y TypeScript**.
+
+[Escritos](https://berniehans.pages.dev/escritos/) · [Laboratorio de proyectos](https://berniehans.pages.dev/laboratorio/) · [Sobre mí](https://berniehans.pages.dev/sobre-mi/)
 
 <details>
 <summary>🛠️ Competencias técnicas e idiomas</summary>
@@ -83,7 +68,7 @@ Anteriormente: Gesnext · Belltech · NTT Data · Indra · Equifax.
 - **AWS, AI & Evals:** Bedrock, SageMaker, Lambda, S3, API Gateway, IAM, CloudWatch, Textract, Docker, LLMs, RAG, Golden Datasets, Ragas, Qdrant, prompt engineering.
 - **Languages:** Java, C#, VBA.
 
-Español: nativo · Inglés: avanzado
+Español: nativo · Inglés: intermedio
 
 </details>
 

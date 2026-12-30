@@ -1,6 +1,6 @@
 # Bernie Benitez · Professional background
 
-**Intelligent Automation & AI Solutions Architect**  
+**AI & Automation Solutions Architect**  
 Lima, Peru
 
 [GitHub profile](README.md) · [English](CAREER.md) · [Español](CAREER.es.md) · [LinkedIn](https://www.linkedin.com/in/bhbenitez/)
@@ -9,9 +9,19 @@ I design and deliver enterprise automation, from process discovery and architect
 
 ## Experience
 
+### Rumbo · AI & Automation Solutions Architect
+
+**2026-10 – Present**
+
+- Design end-to-end enterprise AI, automation and digital transformation solutions aligned with business needs.
+- Build and orchestrate AI agents and generative AI solutions; integrate enterprise applications, REST APIs, cloud services and data platforms.
+- Design and implement solutions across Microsoft Power Platform, Azure and AWS.
+- Identify process optimization opportunities and define technical standards for architecture, security, governance and scalability.
+- Collaborate with multidisciplinary teams and business stakeholders to align technology initiatives with strategic objectives.
+
 ### EVOL · AI & Intelligent Automation Architect
 
-**2026-08 – Present**
+**2026**
 
 - Design and implement enterprise AI agents and automation with Microsoft Power Platform and Copilot Studio.
 - Connect agents to SharePoint and SharePoint Lists, manage context variables, and publish to Teams and Microsoft 365 Copilot.
@@ -78,8 +88,8 @@ Graduated; degree obtained in 2017.
 
 ## Achievements & certification
 
-- National winner of NASA Space Apps Challenge 2025. Developed a Python REST API as the backend for an Amazon Bedrock agent with a knowledge base for a web application.
-- Winner of the International Indra Hackathon.
+- [NASA Space Apps Challenge 2025](https://www.gob.pe/institucion/minedu/noticias/1307796-becarios-del-pronabec-son-finalistas-globales-en-concurso-de-innovacion-de-la-nasa-2025) · Global finalist team, **Memora Lab**. Developed the Python REST API connecting the web application to an Amazon Bedrock agent backed by a knowledge base.
+- [Hack Day Desafío América 2018](https://www.indragroup.com/es/noticias/peru-ganador-hack-day-desafio-america-iniciativa-indra-potenciar-talento-joven-latinoamerica) · Member of the winning Indra Perú team, **Energy Core**, an energy-management proposal using sensors and machine learning.
 - [Blue Prism Certified Developer](https://www.credly.com/badges/6b337c94-aaa3-4324-8088-55798c31cacf?source=linked_in_profile)
 
 ## Technical competencies
@@ -94,14 +104,22 @@ Graduated; degree obtained in 2017.
 
 ## Languages
 
-Spanish: native · English: advanced
+Spanish: native · English: intermediate
 
-## Projects
+## Selected projects
 
-- [AxiomRAG](https://github.com/berniehans/AxiomRAG): Technical documents into cited answers. Hybrid retrieval and GPU reranking.
-- [OmniModel Auditor](https://github.com/berniehans/OmniModel_Auditor): Compare local LLMs on consumer GPUs. Accuracy, JSON compliance and efficiency.
-- [OmniSearch Mesh](https://github.com/berniehans/OmniSearch_Mesh): Six algorithms. One graph. Live race. Reproducible seeds and interactive paths.
-- [Rust Fundamentals](https://github.com/berniehans/rust-fundamentals): 20 chapters in one Cargo workspace. Ownership, concurrency and doc-tests.
+| Project | What it demonstrates |
+|---|---|
+| [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Local hybrid retrieval and configurable external generation; 31 curated reference questions and an evaluation workflow. |
+| [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Local LLM evaluation with separate answer correctness and JSON format checks. Exploratory benchmark, not a model ranking. |
+| [**textector**](https://github.com/berniehans/textector) | Explainable local Spanish text analysis CLI; [release v0.3.1](https://github.com/berniehans/textector/releases/tag/v0.3.1) and [cross-platform CI](https://github.com/berniehans/textector/actions/runs/40247084469). Experimental prefilter, not authorship proof. |
+| [**Titan**](https://github.com/berniehans/titan) | Rust/CUDA inference pilot with [documented runtime and release boundaries](https://github.com/berniehans/titan/blob/master/docs/PROJECT_PAUSE.md). Not a production release. |
+
+Additional: [OmniSearch Mesh](https://github.com/berniehans/OmniSearch_Mesh) · [Rust Fundamentals](https://github.com/berniehans/rust-fundamentals).
+
+## Open-source contributions
+
+- [nvdriver-windows #17](https://github.com/nvdriver/nvdriver-windows/pull/17): Integrated an existing offline Windows validation suite into GitHub Actions.
 
 ---
 

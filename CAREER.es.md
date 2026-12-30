@@ -1,6 +1,6 @@
 # Bernie Benitez · Trayectoria profesional
 
-**Intelligent Automation & AI Solutions Architect**  
+**AI & Automation Solutions Architect**  
 Lima, Peru
 
 [GitHub profile](README.es.md) · [English](CAREER.md) · [Español](CAREER.es.md) · [LinkedIn](https://www.linkedin.com/in/bhbenitez/)
@@ -9,9 +9,19 @@ Diseño e implemento automatización empresarial, desde el levantamiento y la ar
 
 ## Experiencia
 
+### Rumbo · AI & Automation Solutions Architect
+
+**2026-10 – Actualidad**
+
+- Diseño de soluciones empresariales de extremo a extremo para IA, automatización y transformación digital, alineadas con las necesidades del negocio.
+- Desarrollo y orquestación de agentes de IA y soluciones de IA generativa; integración de aplicaciones empresariales, APIs REST, servicios en la nube y plataformas de datos.
+- Diseño e implementación de soluciones en Microsoft Power Platform, Azure y AWS.
+- Identificación de oportunidades de optimización y definición de estándares técnicos de arquitectura, seguridad, gobierno y escalabilidad.
+- Colaboración con equipos multidisciplinarios y áreas de negocio para alinear las iniciativas tecnológicas con los objetivos estratégicos.
+
 ### EVOL · AI & Intelligent Automation Architect
 
-**2026-08 – Actualidad**
+**2026**
 
 - Diseño e implementación de agentes de IA y automatización empresarial con Microsoft Power Platform y Copilot Studio.
 - Conexión de agentes con SharePoint y SharePoint Lists, gestión de variables de contexto y publicación en Teams y Microsoft 365 Copilot.
@@ -78,8 +88,8 @@ Egresado; grado obtenido en 2017.
 
 ## Logros y certificación
 
-- Ganador nacional del NASA Space Apps Challenge 2025. Desarrollo de una API REST en Python como backend de un agente Amazon Bedrock con base de conocimiento para una aplicación web.
-- Ganador del Hackathon Internacional de Indra.
+- [NASA Space Apps Challenge 2025](https://www.gob.pe/institucion/minedu/noticias/1307796-becarios-del-pronabec-son-finalistas-globales-en-concurso-de-innovacion-de-la-nasa-2025) · Equipo finalista global, **Memora Lab**. Desarrollé la API REST en Python que conectaba la aplicación web con un agente de Amazon Bedrock respaldado por una base de conocimiento.
+- [Hack Day Desafío América 2018](https://www.indragroup.com/es/noticias/peru-ganador-hack-day-desafio-america-iniciativa-indra-potenciar-talento-joven-latinoamerica) · Integrante del equipo ganador de Indra Perú, **Energy Core**, propuesta de gestión energética con sensores y aprendizaje automático.
 - [Blue Prism Certified Developer](https://www.credly.com/badges/6b337c94-aaa3-4324-8088-55798c31cacf?source=linked_in_profile)
 
 ## Competencias técnicas
@@ -94,14 +104,22 @@ Egresado; grado obtenido en 2017.
 
 ## Idiomas
 
-Español: nativo · Inglés: avanzado
+Español: nativo · Inglés: intermedio
 
-## Proyectos
+## Proyectos destacados
 
-- [AxiomRAG](https://github.com/berniehans/AxiomRAG): Documentos técnicos y respuestas con citas. Búsqueda híbrida y reranking en GPU.
-- [OmniModel Auditor](https://github.com/berniehans/OmniModel_Auditor): Compara LLM locales en GPU de consumo. Precisión, JSON y eficiencia de hardware.
-- [OmniSearch Mesh](https://github.com/berniehans/OmniSearch_Mesh): Seis algoritmos. Un grafo. Carrera en vivo. Semillas reproducibles y rutas interactivas.
-- [Rust Fundamentals](https://github.com/berniehans/rust-fundamentals): 20 capítulos en un workspace de Cargo. Ownership, concurrencia y doc-tests.
+| Proyecto | Qué demuestra |
+|---|---|
+| [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Recuperación híbrida local y generación externa configurable; 31 preguntas de referencia y un flujo de evaluación. |
+| [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Evaluación local de LLMs que separa el acierto del cumplimiento del formato JSON. Piloto exploratorio, no ranking de modelos. |
+| [**textector**](https://github.com/berniehans/textector) | CLI local explicable para textos en español; [versión v0.3.1](https://github.com/berniehans/textector/releases/tag/v0.3.1) y [CI multiplataforma](https://github.com/berniehans/textector/actions/runs/40247084469). Prefiltro experimental, no prueba de autoría. |
+| [**Titan**](https://github.com/berniehans/titan) | Piloto de inferencia en Rust/CUDA con [límites de ejecución y publicación documentados](https://github.com/berniehans/titan/blob/master/docs/PROJECT_PAUSE.md). No es una versión de producción. |
+
+Adicionales: [OmniSearch Mesh](https://github.com/berniehans/OmniSearch_Mesh) · [Rust Fundamentals](https://github.com/berniehans/rust-fundamentals).
+
+## Contribuciones open source
+
+- [nvdriver-windows #17](https://github.com/nvdriver/nvdriver-windows/pull/17): Integré una suite de validación existente para Windows en GitHub Actions, sin hardware físico.
 
 ---
 
