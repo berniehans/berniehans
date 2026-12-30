@@ -19,9 +19,9 @@ Diseño e implemento automatización empresarial, desde el levantamiento y la ar
 - Identificación de oportunidades de optimización y definición de estándares técnicos de arquitectura, seguridad, gobierno y escalabilidad.
 - Colaboración con equipos multidisciplinarios y áreas de negocio para alinear las iniciativas tecnológicas con los objetivos estratégicos.
 
-### EVOL · AI & Intelligent Automation Architect
+### EVOL (TSnet) · AI & Intelligent Automation Architect
 
-**2026**
+**2026-07 – 2026-10**
 
 - Diseño e implementación de agentes de IA y automatización empresarial con Microsoft Power Platform y Copilot Studio.
 - Conexión de agentes con SharePoint y SharePoint Lists, gestión de variables de contexto y publicación en Teams y Microsoft 365 Copilot.
@@ -29,7 +29,7 @@ Diseño e implemento automatización empresarial, desde el levantamiento y la ar
 - Automatización de ingesta documental e imágenes, conversión a TXT/Markdown, normalización de metadatos y seguimiento en SharePoint.
 - Evaluación de agentes con Golden Datasets, análisis de prompts y grounding, y controles de telemetría, Entra ID, RBAC y DLP.
 
-### Seventec · AI & RPA Solutions Architect
+### SEVENTEC · AI & RPA Solutions Architect
 
 **2023-11 – 2025-05**
 
@@ -38,29 +38,32 @@ Diseño e implemento automatización empresarial, desde el levantamiento y la ar
 - Exposición de Amazon Textract mediante una API centralizada para múltiples instancias de RPA atendido.
 - Uso de SageMaker, Lambda, S3, API Gateway, IAM y CloudWatch para procesamiento, integración y monitoreo.
 
-### Gesnext · Senior RPA Consultant
+### GesNext · RPA Senior Consultant
 
-**2022-12 – 2023-06**
+**2022-12 – 2023-05**
 
 - Auditoría y refactorización de procesos RPA, resolución de incidencias y soporte avanzado en producción para asegurar continuidad operativa.
 
-### Belltech · RPA Consultant
+### Belltech · Consultant, Professional Services
 
 **2022-01 – 2022-11**
 
 - Diseño de arquitecturas escalables en Automation Anywhere A360 con foco en robustez y seguridad.
 - Definición de buenas prácticas y despliegues controlados en Desarrollo, QA y Producción.
 
-### NTT Data · Senior RPA Developer
+### NTT DATA Europe & LATAM · Senior RPA Developer
 
 **2021-08 – 2022-01**
 
 - Mantenimiento y desarrollo evolutivo de robots, monitoreo productivo, análisis de causa raíz y medidas correctivas.
 - Capacitación a nuevos consultores en herramientas de automatización y metodologías del equipo.
 
-### Indra · RPA Analyst - Blue Prism
+### Indra
 
-**2018-06 – 2019-12 / 2020-08 – 2021-07**
+- **Analista RPA** · 2020-08 – 2021-07
+- **Ingeniero informático - Robotic Process Automation** · 2018-06 – 2019-12
+
+Responsabilidades en ambos periodos:
 
 - Gestión del ciclo completo de RPA: levantamiento, diseño, desarrollo, UAT, despliegue y soporte post-producción.
 - Procesamiento de cientos de miles de registros mediante SQL Bulk Insert, tablas temporales y stored procedures, con generación de Work Items para RPA.

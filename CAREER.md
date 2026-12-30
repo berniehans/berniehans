@@ -19,9 +19,9 @@ I design and deliver enterprise automation, from process discovery and architect
 - Identify process optimization opportunities and define technical standards for architecture, security, governance and scalability.
 - Collaborate with multidisciplinary teams and business stakeholders to align technology initiatives with strategic objectives.
 
-### EVOL · AI & Intelligent Automation Architect
+### EVOL (TSnet) · AI & Intelligent Automation Architect
 
-**2026**
+**2026-07 – 2026-10**
 
 - Design and implement enterprise AI agents and automation with Microsoft Power Platform and Copilot Studio.
 - Connect agents to SharePoint and SharePoint Lists, manage context variables, and publish to Teams and Microsoft 365 Copilot.
@@ -29,7 +29,7 @@ I design and deliver enterprise automation, from process discovery and architect
 - Automate document and image ingestion, text/Markdown conversion, metadata normalization and SharePoint tracking.
 - Evaluate agents with Golden Datasets, analyze prompt and grounding patterns, and apply telemetry, Entra ID, RBAC and DLP controls.
 
-### Seventec · AI & RPA Solutions Architect
+### SEVENTEC · AI & RPA Solutions Architect
 
 **2023-11 – 2025-05**
 
@@ -38,29 +38,32 @@ I design and deliver enterprise automation, from process discovery and architect
 - Expose Amazon Textract through a centralized API for multiple attended RPA instances.
 - Use SageMaker, Lambda, S3, API Gateway, IAM and CloudWatch for processing, integration and monitoring.
 
-### Gesnext · Senior RPA Consultant
+### GesNext · RPA Senior Consultant
 
-**2022-12 – 2023-06**
+**2022-12 – 2023-05**
 
 - Audit and refactor RPA processes, resolve incidents and provide advanced production support for operational continuity.
 
-### Belltech · RPA Consultant
+### Belltech · Consultant, Professional Services
 
 **2022-01 – 2022-11**
 
 - Design scalable Automation Anywhere A360 architectures with a focus on robustness and security.
 - Define best practices and controlled deployments across Development, QA and Production.
 
-### NTT Data · Senior RPA Developer
+### NTT DATA Europe & LATAM · Senior RPA Developer
 
 **2021-08 – 2022-01**
 
 - Maintain and enhance production robots, monitor operations, analyze root causes and implement corrective actions.
 - Train new consultants in automation tools and team methodologies.
 
-### Indra · RPA Analyst - Blue Prism
+### Indra
 
-**2018-06 – 2019-12 / 2020-08 – 2021-07**
+- **RPA Analyst** · 2020-08 – 2021-07
+- **Computer Engineer - Robotic Process Automation** · 2018-06 – 2019-12
+
+Responsibilities across both periods:
 
 - Deliver the full RPA lifecycle: discovery, design, development, UAT, deployment and post-production support.
 - Process hundreds of thousands of records using SQL Bulk Insert, temporary tables and stored procedures, generating RPA Work Items.

@@ -46,10 +46,10 @@ Diseño soluciones empresariales de inteligencia artificial y automatización, c
 | Empresa y cargo | Periodo |
 |---|---|
 | **Rumbo** · AI & Automation Solutions Architect | 2026-10 – Actualidad |
-| **EVOL** · AI & Intelligent Automation Architect | 2026 |
-| **Seventec** · AI & RPA Solutions Architect | 2023-11 – 2025-05 |
+| **EVOL (TSnet)** · AI & Intelligent Automation Architect | 2026-07 – 2026-10 |
+| **SEVENTEC** · AI & RPA Solutions Architect | 2023-11 – 2025-05 |
 
-Anteriormente: Gesnext · Belltech · NTT Data · Indra · Equifax.  
+Anteriormente: GesNext · Belltech · NTT DATA Europe & LATAM · Indra · Equifax.  
 [**Trayectoria completa →**](CAREER.es.md)
 
 ## 🌐 Web personal

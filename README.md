@@ -46,10 +46,10 @@ I design enterprise automation and AI solutions, with a focus on agentic systems
 | Company & role | Period |
 |---|---|
 | **Rumbo** · AI & Automation Solutions Architect | 2026-10 – Present |
-| **EVOL** · AI & Intelligent Automation Architect | 2026 |
-| **Seventec** · AI & RPA Solutions Architect | 2023-11 – 2025-05 |
+| **EVOL (TSnet)** · AI & Intelligent Automation Architect | 2026-07 – 2026-10 |
+| **SEVENTEC** · AI & RPA Solutions Architect | 2023-11 – 2025-05 |
 
-Earlier: Gesnext · Belltech · NTT Data · Indra · Equifax.  
+Earlier: GesNext · Belltech · NTT DATA Europe & LATAM · Indra · Equifax.  
 [**Full background →**](CAREER.md)
 
 ## 🌐 Website
