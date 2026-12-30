@@ -15,7 +15,7 @@ I design enterprise automation and AI solutions, with a focus on agentic systems
 | [**textector**](https://github.com/berniehans/textector) | Explainable Spanish text analysis. | [Download release](https://github.com/berniehans/textector/releases/latest) |
 | [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Local evaluation of LLM answer quality, format and performance. | [View charts](https://github.com/berniehans/OmniModel_Auditor/tree/master/plots) |
 | [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Local hybrid retrieval with 31 reference questions. | [Explore architecture](https://github.com/berniehans/AxiomRAG#readme) |
-| [**OmniSearch Mesh**](https://github.com/berniehans/OmniSearch_Mesh) | Reproducible race between six search algorithms. | [Watch the demo](https://github.com/berniehans/OmniSearch_Mesh#readme) |
+| [**OmniSearch Mesh**](https://github.com/berniehans/OmniSearch_Mesh) | Reproducible race between six search algorithms. | [Open live demo](https://berniehans.github.io/OmniSearch_Mesh/) |
 | [**Rust Fundamentals**](https://github.com/berniehans/rust-fundamentals) | Spanish-language Rust book and exercises. | [Read the book](https://berniehans.github.io/rust-fundamentals/) |
 | [**KeepAlive2**](https://github.com/berniehans/KeepAlive2) | Portable Windows utility with an animated demonstration. | [Watch the demo](https://github.com/berniehans/KeepAlive2#preview) |
 
