@@ -15,7 +15,7 @@ Diseño soluciones empresariales de inteligencia artificial y automatización, c
 | [**textector**](https://github.com/berniehans/textector) | Análisis explicable de textos en español. | [Descargar versión](https://github.com/berniehans/textector/releases/latest) |
 | [**OmniModel Auditor**](https://github.com/berniehans/OmniModel_Auditor) | Evaluación local de respuestas, formato y rendimiento de LLM. | [Ver gráficos](https://github.com/berniehans/OmniModel_Auditor/tree/master/plots) |
 | [**AxiomRAG**](https://github.com/berniehans/AxiomRAG) | Recuperación híbrida local con 31 preguntas de referencia. | [Ver arquitectura](https://github.com/berniehans/AxiomRAG#readme) |
-| [**OmniSearch Mesh**](https://github.com/berniehans/OmniSearch_Mesh) | Carrera reproducible de seis algoritmos de búsqueda. | [Ver demostración](https://github.com/berniehans/OmniSearch_Mesh#readme) |
+| [**OmniSearch Mesh**](https://github.com/berniehans/OmniSearch_Mesh) | Carrera reproducible de seis algoritmos de búsqueda. | [Abrir demo interactiva](https://berniehans.github.io/OmniSearch_Mesh/) |
 | [**Rust Fundamentals**](https://github.com/berniehans/rust-fundamentals) | Libro y ejercicios de Rust en español. | [Leer el libro](https://berniehans.github.io/rust-fundamentals/) |
 | [**KeepAlive2**](https://github.com/berniehans/KeepAlive2) | Utilidad portátil para Windows con una demostración animada. | [Ver demostración](https://github.com/berniehans/KeepAlive2#preview) |
 
